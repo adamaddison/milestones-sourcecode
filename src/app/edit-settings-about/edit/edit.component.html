@@ -28,19 +28,19 @@
         <span class="editHeaders" id="countdownValuesEditHeader">COUNTDOWN VALUES</span>
         <div id="countdownValuesInputs" [class.countdownInputsLight]="themeIsLight()" [class.countdownInputsDark]="themeIsDark()">
             <div class="countdownInput" [class.countdownInputLight]="themeIsLight()" [class.countdownInputDark]="themeIsDark()">
-                <span [class.textLight]="themeIsLight()" [class.textDark]="themeIsDark()">Name</span>
+                <span class="countdownInputLabel" [class.textLight]="themeIsLight()" [class.textDark]="themeIsDark()">Name</span>
                 <input type="text" class="countdownInputBox" [class.inputLight]="themeIsLight()" [class.inputDark]="themeIsDark()" [ngModel]="this.editService.edit().name" (ngModelChange)="updateName($event)">
             </div>
             <div class="countdownInput" [class.countdownInputLight]="themeIsLight()" [class.countdownInputDark]="themeIsDark()">
-                <span [class.textLight]="themeIsLight()" [class.textDark]="themeIsDark()">End Message</span>
+                <span class="countdownInputLabel" [class.textLight]="themeIsLight()" [class.textDark]="themeIsDark()">End Message</span>
                 <input type="text" class="countdownInputBox" [class.inputLight]="themeIsLight()" [class.inputDark]="themeIsDark()" [ngModel]="this.editService.edit().endMessage" (ngModelChange)="updateEndMessage($event)">
             </div>
             <div class="countdownInput" [class.countdownInputLight]="themeIsLight()" [class.countdownInputDark]="themeIsDark()">
-                <span [class.textLight]="themeIsLight()" [class.textDark]="themeIsDark()">Start Date</span>
+                <span class="countdownInputLabel" [class.textLight]="themeIsLight()" [class.textDark]="themeIsDark()">Start Date</span>
                 <input type="date" class="countdownInputBox" [class.inputLight]="themeIsLight()" [class.inputDark]="themeIsDark()" [ngModel]="this.editService.edit().startDate | date:'yyyy-MM-dd'" (ngModelChange)="updateStartDate($event)">
             </div>
             <div class="countdownInput" [class.countdownInputLight]="themeIsLight()" [class.countdownInputDark]="themeIsDark()" [class.endDateInputLight]="themeIsLight()" [class.endDateInputDark]="themeIsDark()">
-                <span [class.textLight]="themeIsLight()" [class.textDark]="themeIsDark()">End Date</span>
+                <span class="countdownInputLabel" [class.textLight]="themeIsLight()" [class.textDark]="themeIsDark()">End Date</span>
                 <input type="date" class="countdownInputBox" [class.inputLight]="themeIsLight()" [class.inputDark]="themeIsDark()" [ngModel]="this.editService.edit().endDate | date:'yyyy-MM-dd'" (ngModelChange)="updateEndDate($event)">
             </div>
         </div>
