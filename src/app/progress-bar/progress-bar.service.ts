@@ -15,31 +15,23 @@ export class ProgressBarService
 
     getBarColour = computed(() => {
         let currentDate = new Date( Date.UTC(new Date().getFullYear(), new Date().getMonth(), new Date().getDate()) ).getTime();
-        let barColour = "#000";
 
         // default bar colour for dark / light mode
-        if(this.settingsService.settings().theme == Theme.Dark)
-        {
-            barColour = "rgb(117, 117, 117)";
-        }
-        else
-        {
-            barColour = "#000";
-        }
-
-        // If current date is on milestone date then bar is blue
-        for(let milestone of this.appService.current().milestones)
-        {
-            if(milestone.date.getTime() == currentDate)
-            {
-                barColour = "#218dff";
-            }
-        }
+        let barColour = this.settingsService.settings().theme == Theme.Dark ? "rgb(117, 117, 117)" : "#000";
 
         // If countdown is complete then bar is green
         if(currentDate >= this.appService.current().endDate.getTime())
         {
-            barColour = "#00c6a1";
+            return "#00c6a1";
+        }
+
+        // Otherwise if current date is on milestone date then bar is blue
+        for(let milestone of this.appService.current().milestones)
+        {
+            if(milestone.date.getTime() == currentDate)
+            {
+                return "#218dff";
+            }
         }
 
         return barColour;

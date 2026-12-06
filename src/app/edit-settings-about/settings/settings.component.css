@@ -228,7 +228,7 @@
     width: 100%;
     border: 2px solid #acacac;
     box-sizing: border-box;
-    border-radius: 7px
+    border-radius: 0px
 }
 
 .themeIcons p
@@ -243,7 +243,7 @@
     width: 100%;
     border: 4px solid rgb(20, 134, 255);
     box-sizing: border-box;
-    border-radius: 7px
+    border-radius: 4px
 }
 
 .themeIconsSelected p
@@ -307,13 +307,12 @@
 .backgroundGridIcon
 {
     flex: 1 1 auto;
-    border-radius: 8px;
     width: 100%;
     padding: 3px
 }
 .backgroundGridIcon img
 {
-    border-radius: 8px;
+    border-radius: 0px;
     box-sizing: border-box;
     width: 100%;
     height: 130px;
@@ -329,7 +328,7 @@
 
 #defaultGridIconLight
 {
-    border-radius: 8px;
+    border-radius: 0px;
     box-sizing: border-box;
     width: 100%;
     height: 130px;
@@ -339,7 +338,7 @@
 
 #defaultGridIconDark
 {
-    border-radius: 8px;
+    border-radius: 0px;
     box-sizing: border-box;
     width: 100%;
     height: 130px;
@@ -350,7 +349,7 @@
 {
     border: 4px solid rgb(20, 134, 255) !important;
     box-sizing: border-box !important;
-    border-radius: 7px !important;
+    border-radius: 4px !important;
 }
 
 .gridIconSelected p
